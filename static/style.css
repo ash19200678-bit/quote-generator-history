@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3e8ff;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #512b81;
+}
+
+button {
+    background: #7541a8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #512b81;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.quote-card {
+    background: white;
+    padding: 20px;
+    width: 70%;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px #aaa;
+}
